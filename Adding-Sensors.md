@@ -1,4 +1,4 @@
-GopherSense uses two configuration files to keep track of the sensors and values being logged.  One of these, [`sensors.yaml`](https://github.com/gopher-motorsports/Gopher_Sense/blob/master23/sensors.yaml), explains how the values read by each physical sensor correlates with what it's measuring.  The `sensors.yaml` file is formatted using a syntax called YAML, or "yet another markup language".  YAML is a format for storing that allows it to be easily read and written by a user, but is also universal enough to be multipurpose.  Red hat has an article on YAML [here](https://www.redhat.com/en/topics/automation/what-is-yaml) if you wish to learn more.  An example of a simple `sensors.yaml` file with a single pressure sensor is provided below
+GopherSense uses two configuration files to keep track of the sensors and values being logged.  One of these, [`sensors.yaml`](https://github.com/gopher-motorsports/Gopher_Sense/blob/master23/sensors.yaml), explains how the values read by each sensor correlates with what it's measuring.  An example of a simple `sensors.yaml` file with a single pressure sensor is provided below.
 ```yaml
 sensors:
     pressure_sensor:
