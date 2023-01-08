@@ -1,4 +1,4 @@
 I am a sidebar
-beep
-boop
-beep
+- Thing a 
+    - Thing b
+- Thing c
