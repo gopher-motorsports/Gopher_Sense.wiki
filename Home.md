@@ -1,1 +1,1 @@
-Welcome to the Gopher_Sense wiki!
+GopherSense is a tool used to configure STM32-based modules to log data with [GopherCAN](https://github.com/gopher-motorsports/gophercan-lib).  To find out more about how to configure GopherSense check out the configuration page on the sidebar to the right.
